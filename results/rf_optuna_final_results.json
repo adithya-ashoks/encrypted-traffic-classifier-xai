@@ -1,0 +1,12 @@
+{
+    "Original Random Forest": {
+        "Accuracy": 0.909060458884609,
+        "Macro F1": 0.8956635395942552,
+        "Weighted F1": 0.9089702615688826
+    },
+    "Optuna Tuned Random Forest": {
+        "Accuracy": 0.9057109361915927,
+        "Macro F1": 0.8911454575072241,
+        "Weighted F1": 0.9061110181364662
+    }
+}

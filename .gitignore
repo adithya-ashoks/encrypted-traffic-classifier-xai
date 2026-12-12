@@ -8,3 +8,4 @@ models/random_forest_balanced.pkl
 data/raw/Darknet.CSV
 
 results/cic_darknet2020_cross_dataset_predictions.csv
+models/rf_optuna_model.pkl
